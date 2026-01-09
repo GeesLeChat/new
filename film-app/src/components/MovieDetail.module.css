@@ -1,0 +1,231 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.backButton {
+  display: inline-block;
+  margin-bottom: 30px;
+  padding: 12px 24px;
+  background-color: #6c757d;
+  color: white;
+  text-decoration: none;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+  font-weight: 500;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.backButton:hover {
+  background-color: #5a6268;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.movieDetail {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 50px;
+  flex-wrap: wrap;
+  background-color: #f8f9fa;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.posterSection {
+  flex: 0 0 320px;
+}
+
+.poster {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.addWishlist, .removeWishlist {
+  display: block;
+  width: 100%;
+  margin-top: 15px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.addWishlist {
+  background-color: #ffc107;
+  color: #212529;
+}
+
+.addWishlist:hover {
+  background-color: #e0a800;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(255, 193, 7, 0.3);
+}
+
+.removeWishlist {
+  background-color: #dc3545;
+  color: white;
+}
+
+.removeWishlist:hover {
+  background-color: #c82333;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(220, 53, 69, 0.3);
+}
+
+.infoSection {
+  flex: 1;
+  min-width: 300px;
+}
+
+.infoSection h1 {
+  margin-bottom: 20px;
+  color: #333;
+  font-size: 2.5em;
+  font-weight: 700;
+}
+
+.releaseDate, .rating, .genres {
+  margin: 10px 0;
+  font-weight: 600;
+  font-size: 1.1em;
+  color: #495057;
+}
+
+.overview {
+  margin-top: 25px;
+  line-height: 1.8;
+  font-size: 1.1em;
+  color: #495057;
+}
+
+.trailerSection {
+  margin-top: 40px;
+  background-color: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.trailerSection h2 {
+  margin-bottom: 20px;
+  color: #333;
+  font-size: 1.8em;
+  font-weight: 600;
+}
+
+.castSection, .similarSection {
+  margin-top: 50px;
+  background-color: #f8f9fa;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.castSection h2, .similarSection h2 {
+  margin-bottom: 25px;
+  color: #333;
+  font-size: 1.8em;
+  font-weight: 600;
+}
+
+.castGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 25px;
+}
+
+.castMember {
+  text-align: center;
+  background-color: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.castMember:hover {
+  transform: translateY(-5px);
+}
+
+.castImage {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.castName {
+  margin: 12px 0 8px;
+  font-weight: 600;
+  color: #333;
+  font-size: 1em;
+}
+
+.castCharacter {
+  margin: 0;
+  font-size: 0.9em;
+  color: #6c757d;
+  font-weight: 500;
+}
+
+.similarGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 25px;
+}
+
+.similarMovie {
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.3s ease;
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.similarMovie:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.similarPoster {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.similarMovie:hover .similarPoster {
+  transform: scale(1.05);
+}
+
+.similarMovie h3 {
+  margin: 12px 15px 15px;
+  font-size: 1em;
+  text-align: center;
+  color: #333;
+  font-weight: 600;
+}
+
+.loading, .error {
+  text-align: center;
+  font-size: 1.8em;
+  margin-top: 60px;
+  color: #6c757d;
+  font-weight: 500;
+}
